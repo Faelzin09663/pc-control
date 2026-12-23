@@ -1,0 +1,24 @@
+Apresentando o PC CONTROL: uma central de monitoramento de hardware desenvolvida em Python.
+
+A proposta é reunir os dados do computador em uma interface clara: acompanhar CPU, GPU, memória, armazenamento e rede, consultar o inventário e analisar o histórico de utilização.
+
+O projeto tem 13 telas, gráficos em tempo real, alertas configuráveis, testes opcionais de desempenho e exportação de relatórios em PDF, CSV e JSON.
+
+Algumas decisões técnicas presentes na implementação:
+
+• Coleta em segundo plano, separada da thread da interface.
+• Histórico local em SQLite e consultas com agregação de amostras.
+• Integração com psutil, NVML e APIs do Windows.
+• Diagnóstico com indicação da cobertura dos dados e das limitações dos sensores.
+• Testes automatizados para persistência, alertas, exportações e proteção de processos.
+
+Stack: Python, PySide6, PyQtGraph, NumPy, psutil, NVML, SQLite e ReportLab.
+
+A captura mostra o aplicativo em execução, com leituras reais do computador. Quando uma informação não está disponível, a interface apresenta essa limitação.
+
+Código e documentação:
+https://github.com/Faelzin09663/pc-control
+
+Comentários e sugestões para as próximas versões são bem-vindos.
+
+#Python #PySide6 #DesenvolvimentoDeSoftware #AplicativosDesktop #Portfolio
