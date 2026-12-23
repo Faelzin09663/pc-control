@@ -1,0 +1,6 @@
+PySide6>=6.8,<7
+psutil>=6.1,<8
+pyqtgraph>=0.13.7,<0.15
+numpy>=2.1,<3
+nvidia-ml-py>=12.560
+reportlab>=4.2,<5
